@@ -1,8 +1,10 @@
+# Environnement virtuel
 venv/
-__pycache__/
+
+# Fichiers Python compilés
 *.pyc
-*.zip
-.env
-.DS_Store
-.idea/
-.vscode/
+__pycache__/
+
+# Fichiers temporaires
+*.parquet
+*.csv
